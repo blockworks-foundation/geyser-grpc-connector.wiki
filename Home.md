@@ -7,5 +7,12 @@ These are the currently maintained versions of the library
 | v0.10.6+yellowstone.1.13+solana.1.18.9  | 1.13        | 1.18.9  | release/v0.10.x+yellowstone.1.13 |
 | v0.10.3+yellowstone.1.12+solana.1.17.15 | 1.12        | 1.17.15 | release/v0.10.x+yellowstone.1.12 |
 
+Version number scheme: v<connector_version>+yellowstone.<yellowstone_proto_version>+solana.<solana_version>
+* connector_version: use semver
+* yellowstone_proto_version: use crate version
+* solana_version: branches should target major.minor where tags should target major.minor.patch
 
-main: TBD (maybe latest)
+
+* latest development is on _main_ branch
+
+
