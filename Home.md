@@ -3,7 +3,7 @@ These are the currently maintained versions of the library
 
 | Tag (geyser-grpc-connector)             | Yellowstone | Solana  | Branch                           |
 |-----------------------------------------|-------------|---------|----------------------------------|
-| v0.12.0+yellowstone.3.0.0+solana.2.0    | 3.0.0       | 2.0.16  | release/v0.12.x+yellowstone.3.0.0|
+| v0.12.1+yellowstone.3.0.0+solana.2.0    | 3.0.0       | 2.0.16  | release/v0.12.x+yellowstone.3.0.0|
 | v0.12.0+yellowstone.2.0.0+solana.2.0    | 2.0.0       | 2.0.16  | release/v0.12.x+yellowstone.2.0.0|
 | v0.11.0+yellowstone.2.0.0+solana.2.0    | 2.0.0       | 2.0.16  | release/v0.11.x+yellowstone.2.0.0|
 | v0.10.6+yellowstone.1.15+solana.1.18    | 1.15        | 1.18.15 | release/v0.10.x+yellowstone.1.15 |
