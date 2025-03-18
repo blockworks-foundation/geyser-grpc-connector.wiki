@@ -17,6 +17,6 @@ Version number scheme: v<connector_version>+yellowstone.<yellowstone_proto_versi
 * solana_version: branches should target major.minor where tags should target major.minor.patch
 
 
-* latest development is on _main_ branch (solana 2.0 ATM)
+* latest development is on _main_ branch (solana 2.1 ATM)
 
 
