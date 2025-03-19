@@ -16,6 +16,7 @@ Version number scheme: v<connector_version>+yellowstone.<yellowstone_proto_versi
 * yellowstone_proto_version: use crate version
 * solana_version: branches should target major.minor where tags should target major.minor.patch
 
+Cargo version number is <connector_version>+yellowstone.<yellowstone_proto_version>-solana.<solana_version> (e.g. "0.12.1+yellowstone.5.0.0-solana.2.1")
 
 * latest development is on _main_ branch (solana 2.1 ATM)
 
